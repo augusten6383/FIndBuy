@@ -1,0 +1,38 @@
+ "Recenter on Me" Button
+Floating button to quickly return map to user's location
+Useful when users pan away from their location
+2. Loading Skeleton/Shimmer
+Show store markers loading animation
+Better than blank map while fetching
+3. Store List Toggle
+Switch between Map View ↔ List View
+Some users prefer scrolling through a list
+4. Distance Filters
+Quick filter buttons: "500m | 1km | 2km | 5km"
+Change search radius easily
+5. Store Clustering
+Group nearby stores when zoomed out
+Prevent marker overlap, cleaner UI
+🚀 Medium Improvements
+6. Bottom Sheet instead of Card
+Swipeable bottom sheet (like Google Maps)
+Shows store without blocking map
+7. Quick Product Search
+Show matched products in store markers
+"Has 3 laptops" badge on markers
+8. Category Icons
+Different colored markers for store types
+Electronics 🔌 | Grocery 🛒 | Pharmacy 💊
+9. Recent Searches
+Save recent product/store searches
+Quick re-search with one tap
+💎 Advanced Features
+10. Offline Mode
+Cache nearby stores for offline viewing
+Works without internet
+11. Route Preview
+Show estimated time & traffic
+"15 min drive" or "2 min walk"
+12. Store Hours
+Show "Open Now" or "Closes at 9 PM"
+Filter to only open stores
